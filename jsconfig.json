@@ -1,0 +1,12 @@
+{
+    // Removed the empty 'files' property
+    "references": [
+    ],
+    "compilerOptions": {
+      "baseUrl": ".",
+      "paths": {
+        "@/*": ["./src/*"]
+      }
+    }
+  }
+  
